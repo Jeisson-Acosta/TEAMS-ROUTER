@@ -1,0 +1,60 @@
+.container-chat {
+    position: relative;
+    text-decoration: none;
+}
+.container-chat.nav-chat.active {
+    background-color: #242424;
+    & .info-chat {
+        color: #fff;
+    }
+}
+.container-chat .status-user {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    left: 60px;
+    border-radius: 50%;
+}
+.container-chat .status-user.active{
+    color: #000;
+    background: rgb(47, 172, 47);
+}
+.container-chat .status-user.disconnect {
+    color: #000;
+    background: rgb(168, 168, 168);
+}
+.container-chat .status-user.inactive {
+    color: #000;
+    background: rgb(188, 190, 22);
+}
+.buttons-actions-chat {
+    position: absolute;
+    top: -8px;
+    right: 2px;
+    display: flex;
+    gap: .5rem;
+    opacity: 0;
+}
+.buttons-actions-chat button {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: none;
+    outline: none;
+    border: none;
+    width: max-content;
+    color: #fff;
+    background: #7175eb;
+    padding: 4px;
+    border-radius: 12px;
+    transition: all .25s ease;
+}
+.buttons-actions-chat button.anchor:hover {
+    background-color: rgb(64, 116, 228);
+}
+.buttons-actions-chat button.delete:hover {
+    background: rgb(235, 75, 75);
+}
